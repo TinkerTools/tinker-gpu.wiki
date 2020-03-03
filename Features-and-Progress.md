@@ -1,18 +1,18 @@
 # Potential Energy Terms
 **Van der Waals**
    - [ ] Lennard-Jones 12-6
-   - [x] Halgren Buffered 14-7
+   - :heavy_check_mark: Halgren Buffered 14-7
 
 # Simulation Algorithms
 **Thermostats**
-   - [x] Bussi
+   - :heavy_check_mark: Bussi
 
 **Barostats**
    - [ ] Monte Carlo
 
         |             | Isotropic | Anisotropic |
         |-------------|-----------|-------------|
-        | Molecular   | <ul><li> [x] </li></ul> | <ul><li> [ ] </li></ul> |
+        | Molecular   | :heavy_check_mark:      | <ul><li> [ ] </li></ul> |
         | Atomic      | <ul><li> [ ] </li></ul> | <ul><li> [ ] </li></ul> |
         | Rigid Body  | <ul><li> [ ] </li></ul> | <ul><li> [ ] </li></ul> |
 
@@ -20,8 +20,8 @@
         In Tinker, velocities are also scaled as the box size changes. We don't scale velocities here.
 
 **Integrators**
-   - [x] Verlet
-   - [x] RESPA
+   - :heavy_check_mark: Verlet
+   - :heavy_check_mark: RESPA
 
 | Integrators | Thermostats | Barostats   |
 |-------------|-------------|-------------|
