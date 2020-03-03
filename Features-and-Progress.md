@@ -12,15 +12,18 @@
 
         |             | Isotropic | Anisotropic |
         |-------------|-----------|-------------|
-        | Molecular   | <ul><li> [ ] </li></ul> | <ul><li> [ ] </li></ul> |
+        | Molecular   | <ul><li> [x] </li></ul> | <ul><li> [ ] </li></ul> |
         | Atomic      | <ul><li> [ ] </li></ul> | <ul><li> [ ] </li></ul> |
         | Rigid Body  | <ul><li> [ ] </li></ul> | <ul><li> [ ] </li></ul> |
+
+        Coordinates will be scaled when box size changes in the Monte Carlo trial move.
+        In Tinker, velocities are also scaled as the box size changes. We don't scale velocities here.
 
 **Integrators**
    - [x] Verlet
    - [x] RESPA
 
-| Integrators | Thermostats | Barostats |
-|-------------|-------------|-----------|
-| Verlet      | Bussi       |           |
-| RESPA       | Bussi       |           |
+| Integrators | Thermostats | Barostats   |
+|-------------|-------------|-------------|
+| Verlet      | Bussi       | Monte Carlo |
+| RESPA       | Bussi       |             |
