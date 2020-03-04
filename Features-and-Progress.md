@@ -1,27 +1,44 @@
+# Progress Labels
+   - :heavy_check_mark: Completed
+   - :speech_balloon: In Progress
+   - :pause_button: On Hold
+   - :white_large_square: Not Started
+
 # Potential Energy Terms
 **Van der Waals**
-   - [ ] Lennard-Jones 12-6
-   - :heavy_check_mark: Halgren Buffered 14-7
+   - [ ] Lennard-Jones 12-6 :speech_balloon:
+   - [x] Halgren Buffered 14-7
+
+**Electrostatics**
+   - Permanent Quadrupole 
+      - [x] Non-EWALD
+      - [x] PME
+   - AMOEBA Polarization (Thole)
+      - [x] Non-EWALD
+      - [x] PME
+   - Partial Charge
+      - [ ] Non-EWALD :speech_balloon:
+      - [ ] PME :speech_balloon:
 
 # Simulation Algorithms
 **Thermostats**
-   - :heavy_check_mark: Bussi
+   - [x] Bussi
 
 **Barostats**
-   - [ ] Monte Carlo
+   - [ ] Monte Carlo :pause_button:
 
         |             | Isotropic | Anisotropic |
         |-------------|-----------|-------------|
-        | Molecular   | :heavy_check_mark:      | <ul><li> [ ] </li></ul> |
-        | Atomic      | <ul><li> [ ] </li></ul> | <ul><li> [ ] </li></ul> |
-        | Rigid Body  | <ul><li> [ ] </li></ul> | <ul><li> [ ] </li></ul> |
+        | Molecular   | :heavy_check_mark:   | :white_large_square: |
+        | Atomic      | :white_large_square: | :white_large_square: |
+        | Rigid Body  | :white_large_square: | :white_large_square: |
 
         Coordinates will be scaled when box size changes in the Monte Carlo trial move.
         In Tinker, velocities are also scaled as the box size changes. We don't scale velocities here.
 
 **Integrators**
-   - :heavy_check_mark: Verlet
-   - :heavy_check_mark: RESPA
+   - [x] Verlet
+   - [x] RESPA
 
 | Integrators | Thermostats | Barostats   |
 |-------------|-------------|-------------|
