@@ -26,4 +26,4 @@
 | Integrators | Thermostats | Barostats   |
 |-------------|-------------|-------------|
 | Verlet      | Bussi       | Monte Carlo |
-| RESPA       | Bussi       |             |
+| RESPA       | Bussi       | Monte Carlo |
