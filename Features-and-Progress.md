@@ -9,9 +9,10 @@
 **Van der Waals**
    - [ ] Lennard-Jones 12-6 :speech_balloon:
    - [x] Halgren Buffered 14-7
-   - [ ] VDW 1-4 interactions of all of the VDW potentials above :speech_balloon:
 
-   :bulb: The hydrogen reduction mechanism is only used in Halgren Buffered 14-7 potential.
+:bulb:
+   - VDW 1-4 interactions for LJ potential is used in CHARMM. :speech_balloon:
+   - The hydrogen reduction mechanism is only used in Halgren Buffered 14-7 potential.
 
 **Electrostatics**
    - Permanent Quadrupole 
