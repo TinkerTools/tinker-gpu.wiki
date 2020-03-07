@@ -51,22 +51,23 @@
    | Verlet      | Bussi       | Monte Carlo |
    | RESPA       | Bussi       | Monte Carlo |
 
-# Output
+# Outputs
 **Save Trajectory Frames and Restart Information in MD**
    - Similar to Tinker, we also named the function that repeatedly sends data from GPU to CPU `mdsave`.
    - Because we don't want to halt the GPU in the simulation while data being transferred to CPU, we decided
-   to:
-      - duplicate data on GPU, assuming copying data on GPU is significantly faster than
+   that:
+      - to duplicate data on GPU, assuming copying data on GPU is significantly faster than
       transferring them to CPU;
-      - create another CPU thread (the saving thread) only to write data to disk;
-      - halt the simulation on GPU until duplication completes instead of transfer,
+      - to create another CPU thread (the saving thread) only to write data to disk;
+      - to halt the simulation on GPU until duplication (instead of transfer) completes,
       then notify the saving thread;
-      - the saving thread calls Tinker `mdsave` subroutine to write files;
-      - ensure next duplication won't start until the current duplication finishes;
+      - when notified, the saving thread actively retrieves the duplicated GPU data to CPU,
+      then calls Tinker `mdsave` subroutine to save data in files;
+      - next duplication won't start until current duplication finishes;
       - synchronize two CPU threads (major and saving) at the end of simulation.
 
-   :bulb: Tinker uses files with extension `.dyn` to save the restart information, which doesn't require
-   accelerations (only positions and velocities) in general. We are complying with it here, although Tinker
-   also writes out accelerations for various reasons. As we are calling Tinker `mdsave` here,
-   **acceleration values written to dyn files are actually random values and we will ignore them.
+   :bulb: Tinker uses `.dyn` files to save the restart information, which doesn't require
+   accelerations (only positions and velocities) in general. We comply with it, although Tinker
+   writes out accelerations for various reasons. As we are calling Tinker `mdsave` here,
+   **acceleration values written to .dyn files are actually random values and we will ignore them.
    Never feed them to Tinker** :warning:
