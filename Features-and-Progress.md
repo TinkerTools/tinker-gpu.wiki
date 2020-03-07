@@ -12,7 +12,7 @@
    - [x] Halgren Buffered 14-7
 
 :bulb:
-   - VDW 1-4 interactions for LJ potential is used in CHARMM. :speech_balloon:
+   - Special LJ 1-4 potential is used in CHARMM. :speech_balloon:
    - The hydrogen reduction mechanism is only used in Halgren Buffered 14-7 potential.
 
 **Electrostatics**
