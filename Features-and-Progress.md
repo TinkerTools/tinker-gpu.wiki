@@ -30,6 +30,10 @@
 **Thermostats**
    - [x] Bussi
 
+   :bulb: Bussi thermostat needs a random variable, which is computed as the sum the squares of k N(0,1) random
+   numbers. This is equivalent to chi-squared distribution with k degrees of freedom. We used the equivalent
+   Gamma(k/2, 1/2) distribution here.
+
 **Barostats**
    - [ ] Monte Carlo :pause_button:
 
