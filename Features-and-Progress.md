@@ -37,14 +37,16 @@
 **Barostats**
    - [ ] Monte Carlo :pause_button:
 
-        |             | Isotropic | Anisotropic |
-        |-------------|-----------|-------------|
-        | Molecular   | :heavy_check_mark:   | :white_large_square: |
-        | Atomic      | :white_large_square: | :white_large_square: |
-        | Rigid Body  | :white_large_square: | :white_large_square: |
+      |             | Isotropic | Anisotropic |
+      |-------------|-----------|-------------|
+      | Molecular   | :heavy_check_mark:   | :white_large_square: |
+      | Atomic      | :white_large_square: | :white_large_square: |
+      | Rigid Body  | :white_large_square: | :white_large_square: |
 
-        :bulb: Coordinates will be scaled when box size changes in the Monte Carlo trial move.
-        In Tinker, velocities are also scaled as the box size changes. We don't scale velocities here.
+      :bulb: Coordinates will be scaled when box size changes in the Monte Carlo trial move.
+      In Tinker, velocities are also scaled as the box size changes. We don't scale velocities here.
+
+      :bulb: Tinker uses velocity-based kinetic energy but we are using an ideal gas kinetic energy.
 
 **Integrators**
    - [x] Verlet
