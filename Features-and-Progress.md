@@ -32,7 +32,8 @@
 
    :bulb: Bussi thermostat needs a random variable, which is computed as the sum the squares of k N(0,1) random
    numbers. This is equivalent to chi-squared distribution with k degrees of freedom. We used the equivalent
-   Gamma(k/2,1/2) distribution here.
+   Gamma(k/2,1/2) (or Gamma(k/2,2) if the definition is different, both should include the `exp(-x/2)` term)
+   distribution here.
 
 **Barostats**
    - [ ] Monte Carlo :pause_button:
