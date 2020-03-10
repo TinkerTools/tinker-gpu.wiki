@@ -26,6 +26,8 @@
       - [ ] Non-EWALD :speech_balloon:
       - [ ] PME :speech_balloon:
 
+   :warning: Non-PBC PME is not available yet.
+
 # Simulation Algorithms
 **Thermostats**
    - [x] Bussi
