@@ -8,11 +8,11 @@
 
 # Potential Energy Terms
 **Van der Waals**
-   - [ ] Lennard-Jones 12-6 :speech_balloon:
+   - [x] Lennard-Jones 12-6
    - [x] Halgren Buffered 14-7
 
 :bulb:
-   - Special LJ 1-4 potential is used in CHARMM. :speech_balloon:
+   - CHARMM's special LJ 1-4 potential has been implemented.
    - The hydrogen reduction mechanism is only used in Halgren Buffered 14-7 potential.
 
 **Electrostatics**
