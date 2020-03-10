@@ -12,7 +12,7 @@
    - [x] Halgren Buffered 14-7
 
 :bulb:
-   - CHARMM's special LJ 1-4 pairs has been implemented.
+   - CHARMM's special LJ 1-4 pair has been implemented.
    - The hydrogen reduction mechanism is only used in Halgren Buffered 14-7 potential.
 
 **Electrostatics**
