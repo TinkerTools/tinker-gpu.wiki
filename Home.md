@@ -1,1 +1,1 @@
-[Features and Progress](../Features-and-Progress)
+[Features and Progress](wiki/Features-and-Progress)
