@@ -28,6 +28,8 @@
 
    :warning: Non-PBC PME is not available yet.
 
+   :warning: Only `TINFOIL` PME boundary condition is available. `VACUMM` has not been implemented.
+
 # Simulation Algorithms
 **Thermostats**
    - [x] Bussi
