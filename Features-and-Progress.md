@@ -9,7 +9,11 @@
 # Potential Energy Terms
 **Van der Waals**
    - [x] Lennard-Jones 12-6
+      - [x] CUDA
+      - [x] OpenACC
    - [x] Halgren Buffered 14-7
+      - [x] CUDA
+      - [x] OpenACC
 
 :bulb:
    - CHARMM's special LJ 1-4 pair has been implemented.
@@ -18,17 +22,40 @@
 **Electrostatics**
    - Permanent Quadrupole 
       - [x] Non-EWALD
+         - [x] CUDA
+         - [x] OpenACC
       - [x] PME
+         - [x] CUDA (real space)
+         - [x] OpenACC
    - AMOEBA Polarization (Thole)
       - [x] Non-EWALD
+         - [x] CUDA
+         - [x] OpenACC
       - [x] PME
+         - [x] CUDA (real space)
+         - [x] OpenACC
    - Partial Charge
       - [ ] Non-EWALD :speech_balloon:
-      - [ ] PME :speech_balloon:
+         - [ ] CUDA
+         - [ ] OpenACC
+      - [x] PME
+         - [x] CUDA (real space)
+         - [x] OpenACC
+   - PME Put Multipoles on Grid
+      - [x] CUDA
+      - [x] OpenACC
+   - PME Convolution
+      - [x] OpenACC
+   - PME Compute Potential from Grid
+      - [x] CUDA
+      - [x] OpenACC
 
    :warning: Non-PBC PME is not available yet.
 
    :warning: Only `TINFOIL` PME boundary condition is available. `VACUMM` has not been implemented.
+
+**Valence Terms**
+   - Bond Stretching
 
 # Simulation Algorithms
 **Thermostats**
