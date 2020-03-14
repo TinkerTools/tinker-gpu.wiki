@@ -40,7 +40,7 @@
          - [x] OpenACC
 
          :warning: `Neutral Group Neighbors` and `Neutral Group Cutoffs` mechanisms
-         used in some OPLS force fields are not implemented.
+         used in some non-EWALD OPLS force fields are not implemented.
 
       - [x] PME
          - [x] CUDA (real space)
