@@ -35,9 +35,13 @@
          - [x] CUDA (real space)
          - [x] OpenACC
    - Partial Charge
-      - [ ] Non-EWALD :speech_balloon:
-         - [ ] CUDA
-         - [ ] OpenACC
+      - [x] Non-EWALD
+         - [x] CUDA
+         - [x] OpenACC
+
+         :warning: `Neutral Group Neighbors` and `Neutral Group Cutoffs` mechanisms
+         used in some OPLS force fields are not implemented.
+
       - [x] PME
          - [x] CUDA (real space)
          - [x] OpenACC
@@ -52,7 +56,7 @@
 
    :warning: Non-PBC PME is not available yet.
 
-   :warning: Only `TINFOIL` PME boundary condition is available. `VACUMM` has not been implemented.
+   :warning: Only `TINFOIL` PME boundary condition is available. `VACUUM` has not been implemented.
 
 **Valence Terms**
    - Bond Stretching
