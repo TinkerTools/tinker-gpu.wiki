@@ -48,8 +48,10 @@
          - [x] CUDA
          - [x] OpenACC
 
-         :warning: `Neutral Group Neighbors` and `Neutral Group Cutoffs` mechanisms
-         used in some non-EWALD OPLS force fields are not implemented.
+         :warning: The NEUTRAL-GROUPS and NEIGHBOR-GROUPS keywords and associated code using
+         the "jion" and "kion" arrays are not implemented. These mechanisms have been used
+         in the past (esp. NEUTRAL-GROUPS) for OPLS force fields, but should not be necessary
+         for calculations that use Ewald or that avoid electrostatic "cutoffs"
 
       - [x] PME
          - [x] CUDA (real space)
