@@ -6,6 +6,15 @@
    - :bulb: Note
    - :warning: Warning
 
+# Programs
+   - analyze
+      - [x] e flag
+      - [x] v flag
+   - dynamic
+   - minimize :pause_button:
+   - testgrad
+      - [x] total analytical gradient
+
 # Potential Energy Terms
 **Van der Waals**
    - [x] Lennard-Jones 12-6
