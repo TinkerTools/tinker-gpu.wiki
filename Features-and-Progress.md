@@ -11,7 +11,7 @@
       - [x] e flag
       - [x] v flag
    - dynamic
-   - minimize :pause_button:
+   - minimize :speech_balloon:
    - testgrad
       - [x] total analytical gradient
 
