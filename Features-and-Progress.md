@@ -7,12 +7,12 @@
    - :warning: Warning
 
 # Programs
-   - analyze
+   - [x] analyze
       - [x] e flag
       - [x] v flag
-   - dynamic
-   - minimize :speech_balloon:
-   - testgrad
+   - [x] dynamic
+   - [x] minimize
+   - [x] testgrad
       - [x] total analytical gradient
 
 # Potential Energy Terms
