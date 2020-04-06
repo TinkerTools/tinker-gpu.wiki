@@ -64,8 +64,8 @@
    - PME Compute Potential from Grid
       - [x] CUDA
       - [x] OpenACC
-
-   :warning: Non-PBC PME is not available yet.
+   - Non-PBC PME
+      - [x] OpenACC
 
    :warning: Only `TINFOIL` PME boundary condition is available. `VACUUM` has not been implemented.
 
