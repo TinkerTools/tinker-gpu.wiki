@@ -21,5 +21,5 @@ cufftResult
 ```
 
 > nx: The transform size in the x dimension. This is slowest changing dimension of a transform (strided in memory).
-
+> <br>
 > nz: The transform size in the z dimension. This is fastest changing dimension of a transform (contiguous in memory).
