@@ -1,5 +1,5 @@
-[Features and Progress](wiki/Features-and-Progress)
+- [Features and Progress](wiki/Features-and-Progress)
 
-[Code Formatting Tools](wiki/Code-Formatting-Tools)
+- [Code Formatting Tools](wiki/Code-Formatting-Tools)
 
-[Pitfalls](wiki/Pitfalls)
+- [Pitfalls](wiki/Pitfalls)
