@@ -6,29 +6,6 @@
    - :bulb: Note
    - :warning: Warning
 
-# Programs
-   - [x] analyze
-      - [x] Total Potential Energy and its Components [E]
-      - [ ] Electrostatic Moments and Principle Axes [M]
-      - [x] Internal Virial, dE/dV Values & Pressure [V]
-   - [x] dynamic
-   - [x] minimize
-   - [x] testgrad
-      - [x] total analytical gradient
-
-# Potential Energy Terms
-**Van der Waals**
-   - [x] Lennard-Jones 12-6
-      - [x] CUDA
-      - [x] OpenACC
-   - [x] Halgren Buffered 14-7
-      - [x] CUDA
-      - [x] OpenACC
-
-:bulb:
-   - CHARMM's special LJ 1-4 pair has been implemented.
-   - The hydrogen reduction mechanism is only used in Halgren Buffered 14-7 potential.
-
 **Electrostatics**
    - Permanent Quadrupole 
       - [x] Non-EWALD
