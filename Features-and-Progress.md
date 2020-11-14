@@ -8,8 +8,9 @@
 
 # Programs
    - [x] analyze
-      - [x] e flag
-      - [x] v flag
+      - [x] Total Potential Energy and its Components [E]
+      - [ ] Electrostatic Moments and Principle Axes [M]
+      - [x] Internal Virial, dE/dV Values & Pressure [V]
    - [x] dynamic
    - [x] minimize
    - [x] testgrad
